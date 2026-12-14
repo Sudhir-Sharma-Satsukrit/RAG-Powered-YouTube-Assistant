@@ -7,11 +7,32 @@
 
 ## 📌 Project Overview
 
-This project implements a Retrieval-Augmented Generation (RAG) application that allows users to interact with YouTube video content using natural language.
+## Project Overview
 
-The application extracts video transcripts, processes and splits the text into smaller chunks, generates embeddings, and stores them in a vector database.
+RAG-Powered YouTube Assistant is an AI-powered application that enables users to interact with YouTube videos and podcasts using natural language. The project implements a Retrieval-Augmented Generation (RAG) architecture to help users quickly find relevant information from lengthy video content without having to watch the entire recording manually.
 
-When a user submits a question, the retriever searches for relevant information and provides contextual information to the Large Language Model (LLM) to generate an accurate response.
+The application extracts YouTube video transcripts, processes and splits the text into smaller chunks, generates vector embeddings, and stores them in a FAISS vector database. When a user submits a question, the retriever searches the vector store for the most relevant transcript segments and provides this contextual information to a Large Language Model (LLM). The LLM then generates accurate, context-aware responses based on the video content.
+
+By combining transcript retrieval with generative AI, the assistant allows users to explore long podcasts, interviews, educational videos, and discussions in a fast and efficient manner. In addition to answering questions, the system provides relevant timestamps that enable users to navigate directly to the specific section of the video where a topic was discussed.
+
+### Key Features
+
+- Extracts and processes transcripts from YouTube videos.
+- Implements Retrieval-Augmented Generation (RAG) for context-aware question answering.
+- Generates embeddings and stores them in a FAISS vector database for efficient semantic search.
+- Retrieves relevant transcript segments based on user queries.
+- Answers questions grounded in video content using a Large Language Model (LLM).
+- Provides timestamps for quick navigation to relevant video sections.
+- Generates concise summaries of key topics and discussions.
+- Reduces the time and effort required to search through lengthy podcasts and videos.
+
+### Example Use Case
+
+Instead of watching a three-hour podcast to find a discussion about Artificial Intelligence, users can simply ask:
+
+**"What did the speaker say about Artificial Intelligence?"**
+
+The assistant retrieves the most relevant transcript segments, generates a concise summary of the discussion, and provides the corresponding timestamps, allowing users to jump directly to the relevant part of the video.
 
 ## 🎯 Objectives
 
