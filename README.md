@@ -57,37 +57,29 @@ The application follows a Retrieval-Augmented Generation architecture.
 | Embedding Model | OpenAI Embeddings |
 | Vector Database | ChromaDB / FAISS |
 | Data Source | YouTube |
-| Interface | Streamlit (if applicable) |
+| Interface | Streamlit |
 
 ## 📂 Project Structure
 
 ```text
-youtube-rag-project/
-│
-├── data/
-│   └── transcripts/
+RAG-Powered-YouTube-Assistant/
 │
 ├── docs/
 │   └── images/
 │       └── rag-architecture.png
 │
-├── notebooks/
-│   └── rag_experiment.ipynb
-│
 ├── src/
-│   ├── document_loader.py
-│   ├── text_splitter.py
-│   ├── embeddings.py
-│   ├── vector_store.py
-│   ├── retriever.py
-│   └── rag_pipeline.py
+│   ├── document_ingestion.py
+│   │
+│   └── vectorstore/
+│       └── Gfr50f6ZBvo/
+│           ├── index.faiss
+│           └── index.pkl
 │
-├── tests/
 │
 ├── .env.example
 ├── .gitignore
 ├── requirements.txt
-├── app.py
 └── README.md
 ```
 
