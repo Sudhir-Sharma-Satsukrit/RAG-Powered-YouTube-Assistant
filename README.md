@@ -1,6 +1,6 @@
 # RAG Powered Youtube Assistant
-**Author:** Sudhir Sharma
-**License:** MIT
+**Author:** Sudhir Sharma<br>
+**License:** MIT<br>
 <!--
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![AI](https://img.shields.io/badge/AI-RAG-green)
