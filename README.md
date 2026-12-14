@@ -1,13 +1,22 @@
-# 🎥 YouTube Video RAG Application
-
+# RAG Powered Youtube Assistant
+**Author:** Sudhir Sharma
+<!--
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![AI](https://img.shields.io/badge/AI-RAG-green)
 ![LLM](https://img.shields.io/badge/LLM-LangChain-orange)
-![Status](https://img.shields.io/badge/Status-Development-yellow)
+![Status](https://img.shields.io/badge/Status-Development-yellow) 
+-->
+## 
+## Problem Statement
+Users often struggle to locate specific information or extract key insights from long-form YouTube content, such as podcasts and lectures that can last 2-3 hours. This makes the process time-consuming and inefficient for viewers who need quick answers to specific questions or a concise summary of the video.
 
-## 📌 Project Overview
+
 
 ## Project Overview
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![AI](https://img.shields.io/badge/AI-RAG-green)
+![LLM](https://img.shields.io/badge/LLM-LangChain-orange)
+![Status](https://img.shields.io/badge/Status-Development-yellow) 
 
 RAG-Powered YouTube Assistant is an AI-powered application that enables users to interact with YouTube videos and podcasts using natural language. The project implements a Retrieval-Augmented Generation (RAG) architecture to help users quickly find relevant information from lengthy video content without having to watch the entire recording manually.
 
@@ -22,15 +31,6 @@ Instead of watching a three-hour podcast to find a discussion about Artificial I
 **"What did the speaker say about Artificial Intelligence?"**
 
 The assistant retrieves the most relevant transcript segments, generates a concise summary of the discussion, and provides the corresponding timestamps, allowing users to jump directly to the relevant part of the video.
-
-## 🎯 Objectives
-
-- Extract transcripts from YouTube videos.
-- Process and split video transcripts into chunks.
-- Generate vector embeddings.
-- Store embeddings in a vector database.
-- Retrieve relevant context based on user queries.
-- Generate contextual answers using an LLM.
 
 ## ✨ Key Features
 
