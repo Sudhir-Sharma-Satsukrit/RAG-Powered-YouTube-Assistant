@@ -15,17 +15,6 @@ The application extracts YouTube video transcripts, processes and splits the tex
 
 By combining transcript retrieval with generative AI, the assistant allows users to explore long podcasts, interviews, educational videos, and discussions in a fast and efficient manner. In addition to answering questions, the system provides relevant timestamps that enable users to navigate directly to the specific section of the video where a topic was discussed.
 
-### Key Features
-
-- Extracts and processes transcripts from YouTube videos.
-- Implements Retrieval-Augmented Generation (RAG) for context-aware question answering.
-- Generates embeddings and stores them in a FAISS vector database for efficient semantic search.
-- Retrieves relevant transcript segments based on user queries.
-- Answers questions grounded in video content using a Large Language Model (LLM).
-- Provides timestamps for quick navigation to relevant video sections.
-- Generates concise summaries of key topics and discussions.
-- Reduces the time and effort required to search through lengthy podcasts and videos.
-
 ### Example Use Case
 
 Instead of watching a three-hour podcast to find a discussion about Artificial Intelligence, users can simply ask:
@@ -45,12 +34,15 @@ The assistant retrieves the most relevant transcript segments, generates a conci
 
 ## ✨ Key Features
 
-- YouTube video transcript extraction.
-- Intelligent text chunking.
-- Semantic search using vector embeddings.
-- Context-aware information retrieval.
-- LLM-powered question answering.
-- Retrieval-Augmented Generation architecture.
+- Extracts and processes transcripts from YouTube videos.
+- Implements Retrieval-Augmented Generation (RAG) for context-aware question answering.
+- Generates embeddings and stores them in a FAISS vector database for efficient semantic search.
+- Retrieves relevant transcript segments based on user queries.
+- Answers questions grounded in video content using a Large Language Model (LLM).
+- Provides timestamps for quick navigation to relevant video sections.
+- Generates concise summaries of key topics and discussions.
+- Reduces the time and effort required to search through lengthy podcasts and videos.
+
 
 ## 🏗️ Architecture
 
