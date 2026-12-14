@@ -1,4 +1,4 @@
-# RAG Powered Youtube Assistant
+# RAG-Powered Youtube Assistant
 **Author:** Sudhir Sharma<br>
 **License:** MIT<br>
 <!--
