@@ -1,5 +1,6 @@
 # RAG Powered Youtube Assistant
 **Author:** Sudhir Sharma
+**License:** MIT
 <!--
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![AI](https://img.shields.io/badge/AI-RAG-green)
@@ -141,13 +142,13 @@ OPENAI_API_KEY=your_api_key
 
 Never commit your actual API keys to GitHub.
 
-## 🚀 How to Run
+## How to Run
 
 ```bash
-python app.py
+document_ingestion.py
 ```
 
-## 💡 Example Usage
+## Example Usage
 
 **Input:**
 
@@ -161,7 +162,7 @@ YouTube Video URL
 
 The application retrieves relevant transcript chunks and generates an answer using the LLM.
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - Support multiple YouTube videos.
 - Add conversational memory.
@@ -170,11 +171,11 @@ The application retrieves relevant transcript chunks and generates an answer usi
 - Implement source citations and timestamps.
 - Deploy the application using Docker and cloud services.
 
-## 🤝 Contributing
+## Contributing
 
 Contributions, issues, and feature requests are welcome.
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License.
 
